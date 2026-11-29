@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 19:36:35",
+  "last_updated": "2026-11-29 19:59:16",
   "market_indices": {
     "台股": {
       "symbol": "^TWII",
@@ -8,7 +8,7 @@
       "price_change": 156.28,
       "price_change_percent": "0.40%",
       "status_signal": "🔺",
-      "last_trade_time": "2026-11-28 19:36:34"
+      "last_trade_time": "2026-11-29 19:59:15"
     },
     "美股": {
       "symbol": "NQ=F",
@@ -17,7 +17,7 @@
       "price_change": 664.75,
       "price_change_percent": "2.55%",
       "status_signal": "🔺",
-      "last_trade_time": "2026-11-28 19:36:34"
+      "last_trade_time": "2026-11-29 19:59:15"
     },
     "日股": {
       "symbol": "^N225",
@@ -26,7 +26,7 @@
       "price_change": 1211.91,
       "price_change_percent": "2.11%",
       "status_signal": "🔺",
-      "last_trade_time": "2026-11-28 19:36:34"
+      "last_trade_time": "2026-11-29 19:59:15"
     },
     "韓股": {
       "symbol": "^KS11",
@@ -35,7 +35,7 @@
       "price_change": 204.47,
       "price_change_percent": "4.34%",
       "status_signal": "🔺",
-      "last_trade_time": "2026-11-28 19:36:35"
+      "last_trade_time": "2026-11-29 19:59:16"
     }
   }
 }
