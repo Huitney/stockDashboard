@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-02 10:13:18",
-  "disposition_count": 10,
+  "last_updated": "2026-12-03 14:34:57",
+  "disposition_count": 11,
   "disposition_list": [
+    {
+      "market": "上櫃",
+      "code": "15952",
+      "name": "川寶二",
+      "start_date": "1151204",
+      "end_date": "1151210",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151204~1151210"
+    },
+    {
+      "market": "上櫃",
+      "code": "7717",
+      "name": "萊德光電-KY",
+      "start_date": "1151204",
+      "end_date": "1151210",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151204~1151210"
+    },
+    {
+      "market": "上櫃",
+      "code": "80426",
+      "name": "金山電六",
+      "start_date": "1151204",
+      "end_date": "1151210",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151204~1151210"
+    },
     {
       "market": "上櫃",
       "code": "3691",
@@ -81,26 +111,6 @@
       "condition": "櫃買中心公告",
       "details": "連續3個營業日",
       "full_period": "1151127~1151203"
-    },
-    {
-      "market": "上櫃",
-      "code": "4577",
-      "name": "達航科技",
-      "start_date": "1151126",
-      "end_date": "1151202",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151126~1151202"
-    },
-    {
-      "market": "上櫃",
-      "code": "6697",
-      "name": "東捷資訊",
-      "start_date": "1151126",
-      "end_date": "1151202",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151126~1151202"
     }
   ]
 }
