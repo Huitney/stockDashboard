@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-03 14:34:57",
-  "disposition_count": 11,
+  "last_updated": "2026-12-04 20:22:52",
+  "disposition_count": 14,
   "disposition_list": [
+    {
+      "market": "上櫃",
+      "code": "3441",
+      "name": "聯一光",
+      "start_date": "1151207",
+      "end_date": "1151215",
+      "condition": "櫃買中心公告",
+      "details": "連續5個營業日及沖銷標準",
+      "full_period": "1151207~1151215"
+    },
+    {
+      "market": "上櫃",
+      "code": "6870",
+      "name": "騰雲",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151207~1151211"
+    },
+    {
+      "market": "上櫃",
+      "code": "68701",
+      "name": "騰雲一",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151207~1151211"
+    },
+    {
+      "market": "上櫃",
+      "code": "68702",
+      "name": "騰雲二",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151207~1151211"
+    },
+    {
+      "market": "上櫃",
+      "code": "89965",
+      "name": "高力五",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151207~1151211"
+    },
+    {
+      "market": "上櫃",
+      "code": "89966",
+      "name": "高力六",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151207~1151211"
+    },
     {
       "market": "上櫃",
       "code": "15952",
@@ -81,36 +141,6 @@
       "condition": "櫃買中心公告",
       "details": "連續3個營業日",
       "full_period": "1151130~1151204"
-    },
-    {
-      "market": "上櫃",
-      "code": "3259",
-      "name": "鑫創",
-      "start_date": "1151127",
-      "end_date": "1151203",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151127~1151203"
-    },
-    {
-      "market": "上櫃",
-      "code": "61828",
-      "name": "合晶八",
-      "start_date": "1151127",
-      "end_date": "1151203",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151127~1151203"
-    },
-    {
-      "market": "上櫃",
-      "code": "7856",
-      "name": "漢測",
-      "start_date": "1151127",
-      "end_date": "1151203",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151127~1151203"
     }
   ]
 }

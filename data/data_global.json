@@ -1,41 +1,41 @@
 {
-  "last_updated": "2026-12-03 14:35:01",
+  "last_updated": "2026-12-04 20:22:55",
   "market_indices": {
     "台股": {
       "symbol": "^TWII",
       "item_name": "台灣加權指數",
-      "current_price": 42043.09,
-      "price_change": 503.09,
-      "price_change_percent": "1.21%",
-      "status_signal": "🔺",
-      "last_trade_time": "2026-12-03 14:35:00"
+      "current_price": 40963.46,
+      "price_change": -288.54,
+      "price_change_percent": "-0.70%",
+      "status_signal": "🔻",
+      "last_trade_time": "2026-12-04 20:22:55"
     },
     "美股": {
       "symbol": "NQ=F",
       "item_name": "美股-那斯達克期貨",
-      "current_price": 27289.0,
-      "price_change": -126.0,
-      "price_change_percent": "-0.46%",
+      "current_price": 26939.75,
+      "price_change": -716.75,
+      "price_change_percent": "-2.59%",
       "status_signal": "🔻",
-      "last_trade_time": "2026-12-03 14:35:01"
+      "last_trade_time": "2026-12-04 20:22:55"
     },
     "日股": {
       "symbol": "^N225",
       "item_name": "日股-日經225指數",
-      "current_price": 61609.9,
-      "price_change": 977.17,
-      "price_change_percent": "1.61%",
-      "status_signal": "🔺",
-      "last_trade_time": "2026-12-03 14:35:01"
+      "current_price": 59944.73,
+      "price_change": -1665.17,
+      "price_change_percent": "-2.70%",
+      "status_signal": "🔻",
+      "last_trade_time": "2026-12-04 20:22:55"
     },
     "韓股": {
       "symbol": "^KS11",
       "item_name": "韓股-韓國綜合指數",
-      "current_price": 5518.27,
-      "price_change": 169.41,
-      "price_change_percent": "3.17%",
-      "status_signal": "🔺",
-      "last_trade_time": "2026-12-03 14:35:01"
+      "current_price": 5241.55,
+      "price_change": -276.72,
+      "price_change_percent": "-5.01%",
+      "status_signal": "🔻",
+      "last_trade_time": "2026-12-04 20:22:55"
     }
   }
 }
