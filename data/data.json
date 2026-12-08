@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-06 19:55:15",
-  "disposition_count": 8,
+  "last_updated": "2026-12-08 01:22:48",
+  "disposition_count": 12,
   "disposition_list": [
+    {
+      "market": "上櫃",
+      "code": "3441",
+      "name": "聯一光",
+      "start_date": "1151207",
+      "end_date": "1151215",
+      "condition": "櫃買中心公告",
+      "details": "連續5個營業日及沖銷標準",
+      "full_period": "1151207~1151215"
+    },
+    {
+      "market": "上櫃",
+      "code": "6870",
+      "name": "騰雲",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151207~1151211"
+    },
+    {
+      "market": "上櫃",
+      "code": "68701",
+      "name": "騰雲一",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151207~1151211"
+    },
+    {
+      "market": "上櫃",
+      "code": "68702",
+      "name": "騰雲二",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151207~1151211"
+    },
+    {
+      "market": "上櫃",
+      "code": "89965",
+      "name": "高力五",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151207~1151211"
+    },
+    {
+      "market": "上櫃",
+      "code": "89966",
+      "name": "高力六",
+      "start_date": "1151207",
+      "end_date": "1151211",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151207~1151211"
+    },
     {
       "market": "上櫃",
       "code": "15952",
@@ -61,26 +121,6 @@
       "condition": "櫃買中心公告",
       "details": "連續3個營業日",
       "full_period": "1151203~1151209"
-    },
-    {
-      "market": "上櫃",
-      "code": "5013",
-      "name": "強新",
-      "start_date": "1151130",
-      "end_date": "1151204",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151130~1151204"
-    },
-    {
-      "market": "上櫃",
-      "code": "68301",
-      "name": "汎銓一",
-      "start_date": "1151130",
-      "end_date": "1151204",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151130~1151204"
     }
   ]
 }
