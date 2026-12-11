@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-10 02:29:49",
-  "disposition_count": 21,
+  "last_updated": "2026-12-11 05:23:15",
+  "disposition_count": 22,
   "disposition_list": [
+    {
+      "market": "上櫃",
+      "code": "8155",
+      "name": "博智",
+      "start_date": "1151211",
+      "end_date": "1151217",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151211~1151217"
+    },
+    {
+      "market": "上櫃",
+      "code": "81551",
+      "name": "博智一",
+      "start_date": "1151211",
+      "end_date": "1151217",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151211~1151217"
+    },
+    {
+      "market": "上櫃",
+      "code": "81552",
+      "name": "博智二",
+      "start_date": "1151211",
+      "end_date": "1151217",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151211~1151217"
+    },
+    {
+      "market": "上櫃",
+      "code": "81553",
+      "name": "博智三",
+      "start_date": "1151211",
+      "end_date": "1151217",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151211~1151217"
+    },
     {
       "market": "上櫃",
       "code": "5490",
@@ -181,36 +221,6 @@
       "condition": "櫃買中心公告",
       "details": "連續3個營業日",
       "full_period": "1151204~1151210"
-    },
-    {
-      "market": "上櫃",
-      "code": "3691",
-      "name": "碩禾",
-      "start_date": "1151203",
-      "end_date": "1151209",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151203~1151209"
-    },
-    {
-      "market": "上櫃",
-      "code": "36913",
-      "name": "碩禾三",
-      "start_date": "1151203",
-      "end_date": "1151209",
-      "condition": "櫃買中心公告",
-      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
-      "full_period": "1151203~1151209"
-    },
-    {
-      "market": "上櫃",
-      "code": "711809",
-      "name": "聖暉*永豐64購02",
-      "start_date": "1151203",
-      "end_date": "1151209",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151203~1151209"
     }
   ]
 }
