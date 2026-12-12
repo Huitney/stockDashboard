@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-11 05:23:15",
-  "disposition_count": 22,
+  "last_updated": "2026-12-12 05:13:21",
+  "disposition_count": 23,
   "disposition_list": [
+    {
+      "market": "上櫃",
+      "code": "3529",
+      "name": "力旺",
+      "start_date": "1151214",
+      "end_date": "1151218",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151214~1151218"
+    },
+    {
+      "market": "上櫃",
+      "code": "710204",
+      "name": "世紀*國票61購01",
+      "start_date": "1151214",
+      "end_date": "1151218",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151214~1151218"
+    },
+    {
+      "market": "上櫃",
+      "code": "729186",
+      "name": "華星光統一61購01",
+      "start_date": "1151214",
+      "end_date": "1151218",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151214~1151218"
+    },
+    {
+      "market": "上櫃",
+      "code": "81551",
+      "name": "博智一",
+      "start_date": "1151214",
+      "end_date": "1151218",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151214~1151218"
+    },
     {
       "market": "上櫃",
       "code": "8155",
@@ -191,36 +231,6 @@
       "condition": "櫃買中心公告",
       "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
       "full_period": "1151207~1151211"
-    },
-    {
-      "market": "上櫃",
-      "code": "15952",
-      "name": "川寶二",
-      "start_date": "1151204",
-      "end_date": "1151210",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151204~1151210"
-    },
-    {
-      "market": "上櫃",
-      "code": "7717",
-      "name": "萊德光電-KY",
-      "start_date": "1151204",
-      "end_date": "1151210",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151204~1151210"
-    },
-    {
-      "market": "上櫃",
-      "code": "80426",
-      "name": "金山電六",
-      "start_date": "1151204",
-      "end_date": "1151210",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151204~1151210"
     }
   ]
 }
