@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-16 20:49:54",
-  "disposition_count": 24,
+  "last_updated": "2026-12-17 17:42:28",
+  "disposition_count": 23,
   "disposition_list": [
+    {
+      "market": "上櫃",
+      "code": "6241",
+      "name": "鑫永洋",
+      "start_date": "1151218",
+      "end_date": "1151224",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151218~1151224"
+    },
+    {
+      "market": "上櫃",
+      "code": "7717",
+      "name": "萊德光電-KY",
+      "start_date": "1151218",
+      "end_date": "1151229",
+      "condition": "櫃買中心公告",
+      "details": "連續5個營業日及沖銷標準",
+      "full_period": "1151218~1151229"
+    },
     {
       "market": "上櫃",
       "code": "3564",
@@ -211,36 +231,6 @@
       "condition": "櫃買中心公告",
       "details": "連續3個營業日及沖銷標準",
       "full_period": "1151210~1151218"
-    },
-    {
-      "market": "上櫃",
-      "code": "6590",
-      "name": "普鴻",
-      "start_date": "1151210",
-      "end_date": "1151216",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151210~1151216"
-    },
-    {
-      "market": "上櫃",
-      "code": "6865",
-      "name": "偉康科技",
-      "start_date": "1151210",
-      "end_date": "1151216",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151210~1151216"
-    },
-    {
-      "market": "上櫃",
-      "code": "68702",
-      "name": "騰雲二",
-      "start_date": "1151210",
-      "end_date": "1151216",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151210~1151216"
     }
   ]
 }
