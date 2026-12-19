@@ -1,27 +1,7 @@
 {
-  "last_updated": "2026-12-18 17:26:55",
-  "disposition_count": 21,
+  "last_updated": "2026-12-19 16:35:16",
+  "disposition_count": 19,
   "disposition_list": [
-    {
-      "market": "上櫃",
-      "code": "8272",
-      "name": "全景軟體",
-      "start_date": "1151221",
-      "end_date": "1151228",
-      "condition": "櫃買中心公告",
-      "details": "最近10個營業日內有6個營業日",
-      "full_period": "1151221~1151228"
-    },
-    {
-      "market": "上櫃",
-      "code": "8932",
-      "name": "智通*",
-      "start_date": "1151221",
-      "end_date": "1151228",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151221~1151228"
-    },
     {
       "market": "上櫃",
       "code": "6241",
