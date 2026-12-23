@@ -1,5 +1,156 @@
 {
-  "last_updated": "2026-12-22 18:49:16",
-  "disposition_count": 0,
-  "disposition_list": []
+  "last_updated": "2026-12-23 18:43:54",
+  "disposition_count": 15,
+  "disposition_list": [
+    {
+      "market": "上櫃",
+      "code": "3259",
+      "name": "鑫創",
+      "start_date": "1151224",
+      "end_date": "1151231",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151224~1151231"
+    },
+    {
+      "market": "上櫃",
+      "code": "7819",
+      "name": "精誠金融",
+      "start_date": "1151224",
+      "end_date": "1151231",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151224~1151231"
+    },
+    {
+      "market": "上櫃",
+      "code": "4198",
+      "name": "欣大健康",
+      "start_date": "1151223",
+      "end_date": "1151230",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151223~1151230"
+    },
+    {
+      "market": "上櫃",
+      "code": "41981",
+      "name": "欣大健康一",
+      "start_date": "1151223",
+      "end_date": "1151230",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151223~1151230"
+    },
+    {
+      "market": "上櫃",
+      "code": "6241",
+      "name": "鑫永洋",
+      "start_date": "1151223",
+      "end_date": "1151230",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151223~1151230"
+    },
+    {
+      "market": "上櫃",
+      "code": "6590",
+      "name": "普鴻",
+      "start_date": "1151222",
+      "end_date": "1151229",
+      "condition": "櫃買中心公告",
+      "details": "連續5個營業日",
+      "full_period": "1151222~1151229"
+    },
+    {
+      "market": "上櫃",
+      "code": "8272",
+      "name": "全景軟體",
+      "start_date": "1151221",
+      "end_date": "1151228",
+      "condition": "櫃買中心公告",
+      "details": "最近10個營業日內有6個營業日",
+      "full_period": "1151221~1151228"
+    },
+    {
+      "market": "上櫃",
+      "code": "8932",
+      "name": "智通*",
+      "start_date": "1151221",
+      "end_date": "1151228",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151221~1151228"
+    },
+    {
+      "market": "上櫃",
+      "code": "6241",
+      "name": "鑫永洋",
+      "start_date": "1151218",
+      "end_date": "1151224",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151218~1151224"
+    },
+    {
+      "market": "上櫃",
+      "code": "7717",
+      "name": "萊德光電-KY",
+      "start_date": "1151218",
+      "end_date": "1151229",
+      "condition": "櫃買中心公告",
+      "details": "連續5個營業日及沖銷標準",
+      "full_period": "1151218~1151229"
+    },
+    {
+      "market": "上櫃",
+      "code": "3564",
+      "name": "其陽",
+      "start_date": "1151217",
+      "end_date": "1151228",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日及沖銷標準",
+      "full_period": "1151217~1151228"
+    },
+    {
+      "market": "上櫃",
+      "code": "35642",
+      "name": "其陽二",
+      "start_date": "1151217",
+      "end_date": "1151228",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151217~1151228"
+    },
+    {
+      "market": "上櫃",
+      "code": "6423",
+      "name": "億而得",
+      "start_date": "1151217",
+      "end_date": "1151223",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151217~1151223"
+    },
+    {
+      "market": "上櫃",
+      "code": "711809",
+      "name": "聖暉*永豐64購02",
+      "start_date": "1151217",
+      "end_date": "1151223",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151217~1151223"
+    },
+    {
+      "market": "上櫃",
+      "code": "729186",
+      "name": "華星光統一61購01",
+      "start_date": "1151217",
+      "end_date": "1151223",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151217~1151223"
+    }
+  ]
 }
