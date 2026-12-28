@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-27 17:50:01",
-  "disposition_count": 12,
+  "last_updated": "2026-12-28 22:01:00",
+  "disposition_count": 15,
   "disposition_list": [
+    {
+      "market": "上櫃",
+      "code": "4198",
+      "name": "欣大健康",
+      "start_date": "1151229",
+      "end_date": "1160105",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151229~1160105"
+    },
+    {
+      "market": "上櫃",
+      "code": "41981",
+      "name": "欣大健康一",
+      "start_date": "1151229",
+      "end_date": "1160105",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151229~1160105"
+    },
+    {
+      "market": "上櫃",
+      "code": "5212",
+      "name": "凌網",
+      "start_date": "1151229",
+      "end_date": "1160105",
+      "condition": "櫃買中心公告",
+      "details": "連續5個營業日",
+      "full_period": "1151229~1160105"
+    },
+    {
+      "market": "上櫃",
+      "code": "52121",
+      "name": "凌網一",
+      "start_date": "1151229",
+      "end_date": "1160105",
+      "condition": "櫃買中心公告",
+      "details": "轉(交)換公司債之標的證券經本中心或臺灣證券交易所發布處置",
+      "full_period": "1151229~1160105"
+    },
     {
       "market": "上櫃",
       "code": "3259",
@@ -81,16 +121,6 @@
       "condition": "櫃買中心公告",
       "details": "連續3個營業日",
       "full_period": "1151221~1151228"
-    },
-    {
-      "market": "上櫃",
-      "code": "6241",
-      "name": "鑫永洋",
-      "start_date": "1151218",
-      "end_date": "1151224",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1151218~1151224"
     },
     {
       "market": "上櫃",
