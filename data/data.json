@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-29 19:40:08",
+  "last_updated": "2026-12-30 23:29:50",
   "disposition_count": 15,
   "disposition_list": [
+    {
+      "market": "上櫃",
+      "code": "5353",
+      "name": "台林",
+      "start_date": "1151231",
+      "end_date": "1160107",
+      "condition": "櫃買中心公告",
+      "details": "連續3個營業日",
+      "full_period": "1151231~1160107"
+    },
+    {
+      "market": "上櫃",
+      "code": "8272",
+      "name": "全景軟體",
+      "start_date": "1151231",
+      "end_date": "1160107",
+      "condition": "櫃買中心公告",
+      "details": "最近10個營業日內有6個營業日",
+      "full_period": "1151231~1160107"
+    },
     {
       "market": "上櫃",
       "code": "3259",
@@ -131,26 +151,6 @@
       "condition": "櫃買中心公告",
       "details": "連續3個營業日",
       "full_period": "1151223~1151230"
-    },
-    {
-      "market": "上櫃",
-      "code": "6590",
-      "name": "普鴻",
-      "start_date": "1151222",
-      "end_date": "1151229",
-      "condition": "櫃買中心公告",
-      "details": "連續5個營業日",
-      "full_period": "1151222~1151229"
-    },
-    {
-      "market": "上櫃",
-      "code": "7717",
-      "name": "萊德光電-KY",
-      "start_date": "1151218",
-      "end_date": "1151229",
-      "condition": "櫃買中心公告",
-      "details": "連續5個營業日及沖銷標準",
-      "full_period": "1151218~1151229"
     }
   ]
 }
