@@ -1,27 +1,7 @@
 {
-  "last_updated": "2026-12-31 19:33:41",
-  "disposition_count": 14,
+  "last_updated": "2027-01-01 19:29:52",
+  "disposition_count": 12,
   "disposition_list": [
-    {
-      "market": "上櫃",
-      "code": "6733",
-      "name": "博晟生醫",
-      "start_date": "1160104",
-      "end_date": "1160108",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1160104~1160108"
-    },
-    {
-      "market": "上櫃",
-      "code": "717405",
-      "name": "旺矽富邦7A購01",
-      "start_date": "1160104",
-      "end_date": "1160108",
-      "condition": "櫃買中心公告",
-      "details": "連續3個營業日",
-      "full_period": "1160104~1160108"
-    },
     {
       "market": "上櫃",
       "code": "5353",
